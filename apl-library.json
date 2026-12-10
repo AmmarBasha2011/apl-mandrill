@@ -3,7 +3,7 @@
  "package": "mandrill",
  "version": "1.0.0",
  "title": "مكتبة mandrill للغة APL",
- "description": "مكتبة mandrill للغة APL. كلمات عربية للغة APL تلف حزمة mandrill.",
+ "description": "البريد المعاملاتي عبر Mandrill المهجور بأسماء عربية: أخطاء الدفع والسمعة.",
  "entry": "mandrill_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
